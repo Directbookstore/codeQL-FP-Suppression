@@ -1,0 +1,13 @@
+# .gitignore additions (append these lines)
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+# Streamlit/Secrets
+.streamlit/secrets.toml
+# Data & artifacts (adjust to what you truly want in Git)
+artifacts/
+data/
+*.npy
+*.pkl

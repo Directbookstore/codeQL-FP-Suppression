@@ -1,0 +1,19 @@
+
+# Thresholds for FP/TP similarity decisions
+similarity:
+  fp_threshold: 0.80   # cosine similarity to FP library to call as FP
+  tp_margin: 0.05      # require FP_sim > TP_sim + margin to call FP when TP lib present
+
+# Rationale generation (LLM)
+rationale:
+  enabled: true
+  max_examples: 6   # number of nearest FP examples to include in the prompt
+
+# Columns to build embedding text (join with " | ")
+text_fields:
+  - rule_id
+  - severity
+  - file_path
+  - function_name
+  - message
+  - code_snippet

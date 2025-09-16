@@ -1,0 +1,18 @@
+{
+  "similarity": {
+    "fp_threshold": 0.8,
+    "tp_margin": 0.05
+  },
+  "rationale": {
+    "enabled": true,
+    "max_examples": 6
+  },
+  "text_fields": [
+    "rule_id",
+    "severity",
+    "file_path",
+    "function_name",
+    "message",
+    "code_snippet"
+  ]
+}
